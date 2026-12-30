@@ -142,17 +142,17 @@ O projeto utiliza os recursos de agendamento do Prefect para automatizar a execu
 
 A estrutura utiliza três componentes principais:
 
-    - **Deployment**: registra o fluxo de execução e permite configurar sua programação.
-    - **Work Pool**: disponibiliza a estrutura responsável por receber e organizar as execuções.
-    - **Worker**: monitora o Work Pool, identifica as execuções programadas e inicia os processos.
+   - Deployment: registra o fluxo de execução e permite configurar sua programação.
+   - Work Pool: disponibiliza a estrutura responsável por receber e organizar as execuções.
+   - Worker: monitora o Work Pool, identifica as execuções programadas e inicia os processos.
 
 **Funcionamento do agendamento**
 
-    1. O fluxo principal é registrado como um Deployment no Prefect.
-    2. O agendamento mensal é configurado no Deployment.
-    3. O Worker é iniciado e conectado ao Work Pool correspondente.
-    4. Quando chega o horário programado, o Worker identifica a execução pendente e submete o processo.
-    5. O Prefect acompanha a execução e registra os logs, status e resultados das tarefas.
+   1. O fluxo principal é registrado como um Deployment no Prefect.
+   2. O agendamento mensal é configurado no Deployment.
+   3. O Worker é iniciado e conectado ao Work Pool correspondente.
+   4. Quando chega o horário programado, o Worker identifica a execução pendente e submete o processo.
+   5. O Prefect acompanha a execução e registra os logs, status e resultados das tarefas.
 
 **Inicialização do Worker**
 
