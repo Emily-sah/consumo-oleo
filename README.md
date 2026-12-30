@@ -178,7 +178,7 @@ O Prefect permite acompanhar:
 - Dependências entre os pipelines.
 - Execuções programadas e histórico dos Deployments.
 
-O processo do pipeline pode ser visto na figura [pipeline_prefect.](pipeline_prefect.png)
+Um exemplo do processo de pipeline pode ser visto na figura [pipeline_prefect.](pipeline_prefect.png)
 
 ## **Resultados**
 
