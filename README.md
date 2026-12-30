@@ -20,14 +20,14 @@ Ao final do processo, os resultados são reunidos e utilizados para gerar gráfi
 
 # **Objetivos**
 
-    - Automatizar a coleta de dados de consumo através da API do SGMAN.
-    - Padronizar o tratamento dos dados de diferentes materiais.
-    - Calcular o consumo mensal individual de cada óleo e graxa.
-    - Consolidar os resultados em um único fluxo de processamento.
-    - Gerar gráficos para acompanhamento do consumo mensal.
-    - Armazenar o histórico de consumo mensal.
-    - Facilitar o monitoramento e a identificação de falhas através do Prefect.
-    - Automatizar a execução mensal através de agendamentos do Prefect.
+   - Automatizar a coleta de dados de consumo através da API do SGMAN.
+   - Padronizar o tratamento dos dados de diferentes materiais.
+   - Calcular o consumo mensal individual de cada óleo e graxa.
+   - Consolidar os resultados em um único fluxo de processamento.
+   - Gerar gráficos para acompanhamento do consumo mensal.
+   - Armazenar o histórico de consumo mensal.
+   - Facilitar o monitoramento e a identificação de falhas através do Prefect.
+   - Automatizar a execução mensal através de agendamentos do Prefect.
 
 
 # **Tecnologias utilizadas**
