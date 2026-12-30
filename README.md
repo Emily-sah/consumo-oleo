@@ -120,14 +120,17 @@ Na raiz do projeto, crie um arquivo .env com base no modelo [.env.example.](.env
 
 Exemplo:
 
+```text
 // API SGMAN
-URL=https://api.sgman.com.br/spare/listar_consumo
 SGMAN_API_TOKEN=SEU_TOKEN
+
+// URL 
+URL=https://api.sgman.com.br/spare/listar_consumo
 
 // PERÍODO DE CONSULTA
 DATA_INICIO=YYYY-MM-DD
 DATA_FIM=YYYY-MM-DD
-
+```
 
 ## **Execução**
 
