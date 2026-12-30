@@ -1,7 +1,7 @@
-## Controle Mensal de Consumo de Óleos e Graxas
+# Controle Mensal de Consumo de Óleos e Graxas
 
 
-### **Sobre o projeto**
+## **Sobre o projeto**
 
 Este projeto consiste em um **pipeline de ETL (Extract, Transform, Load)** desenvolvido em Python para automatizar a extração, tratamento, cálculo e o armazenamento dos dados mensais de consumo de óleos lubrificantes e graxas utilizados em operação.
 
@@ -18,7 +18,7 @@ O projeto também utiliza os recursos de agendamento do Prefect, por meio de Dep
 Ao final do processo, os resultados são reunidos e utilizados para gerar gráficos de consumo mensal e alimentar um histórico de consumo, permitindo acompanhar a evolução dos materiais ao longo do tempo.
 
 
-# **Objetivos**
+## **Objetivos**
 
    - Automatizar a coleta de dados de consumo através da API do SGMAN.
    - Padronizar o tratamento dos dados de diferentes materiais.
@@ -30,7 +30,7 @@ Ao final do processo, os resultados são reunidos e utilizados para gerar gráfi
    - Automatizar a execução mensal através de agendamentos do Prefect.
 
 
-# **Tecnologias utilizadas**
+## **Tecnologias utilizadas**
 
    - Python: linguagem principal do projeto.
    - Pandas: manipulação e tratamento de dados.
@@ -41,7 +41,8 @@ Ao final do processo, os resultados são reunidos e utilizados para gerar gráfi
    - Python-dotenv: gerenciamento das variáveis de ambiente.
 
 
-# **Estrutura do projeto**
+## **Estrutura do projeto**
+
 ```text
 consumo_oleo/
 │
@@ -72,7 +73,8 @@ consumo_oleo/
 ├── requirements.txt
 └── README.md
 ```
-# **Funcionamento do projeto**
+
+## **Funcionamento do projeto**
 
 O processo é dividido em quatro etapas principais:
 
@@ -97,7 +99,7 @@ Os dados são registrados no arquivo dados/historico_consumo.csv, permitindo pre
 Quando uma competência já está registrada, seus valores são atualizados em vez de gerar registros duplicados.
 
 
-# **Instalação**
+## **Instalação**
 
     1. Clonar o repositório -> `git clone URL_DO_REPOSITORIO`
     2. Acessar a pasta do projeto -> `cd consumo_oleo`
@@ -106,7 +108,7 @@ Quando uma competência já está registrada, seus valores são atualizados em v
     5. Instalar as dependências -> `pip install -r requirements.txt`
 
 
-# **Configuração**
+## **Configuração**
 
 O projeto utiliza variáveis de ambiente para armazenar as credenciais de acesso à API do SGMAN e definir o período de consulta.
 
@@ -123,14 +125,14 @@ DATA_INICIO=YYYY-MM-DD
 DATA_FIM=YYYY-MM-DD
 
 
-# **Execução**
+## **Execução**
 
 Com as dependências instaladas e o token configurado, execute o projeto a partir da pasta principal -> `python -m src.main`
 
 O Prefect ficará responsável por orquestrar os pipelines e registrar as informações de execução.
 
 
-# **Agendamento automático com Prefect**
+## **Agendamento automático com Prefect**
 
 O projeto utiliza os recursos de agendamento do Prefect para automatizar a execução mensal dos pipelines, dispensando a necessidade de iniciar manualmente cada processamento.
 
@@ -158,7 +160,7 @@ Após a inicialização, o Worker permanece monitorando o Work Pool e aguardando
 
 **Observação:** para que os agendamentos sejam executados automaticamente, o Worker e a infraestrutura do Prefect precisam estar disponíveis. O Worker pode ser iniciado em um terminal, mas deve permanecer ativo para processar os fluxos programados.
 
-# **Monitoramento**
+## **Monitoramento**
 
 O Prefect permite acompanhar:
 
@@ -169,14 +171,14 @@ O Prefect permite acompanhar:
 - Dependências entre os pipelines.
 - Execuções programadas e histórico dos Deployments.
 
-# **Resultados**
+## **Resultados**
 
 Ao finalizar o processamento, o projeto gera um gráfico com o consumo mensal dos materiais analisados,
 no qual são armazenados no diretório relatorios/.
 
 O histórico consolidado é armazenado no arquivo dados/historico_consumo.csv, permitindo acompanhar a evolução do consumo mensal e preservar os resultados das competências anteriores.
 
-# **Melhorias futuras**
+## **Melhorias futuras**
 
 Exportar os resultados consolidados para Excel.
 Desenvolver relatórios históricos.
