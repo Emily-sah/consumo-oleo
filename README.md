@@ -116,7 +116,7 @@ Quando uma competência já está registrada, seus valores são atualizados em v
 
 O projeto utiliza variáveis de ambiente para armazenar as credenciais de acesso à API do SGMAN e definir o período de consulta.
 
-Na raiz do projeto, crie um arquivo .env com base no modelo .env.example.
+Na raiz do projeto, crie um arquivo .env com base no modelo [.env.example.](.env.example)
 
 Exemplo:
 
