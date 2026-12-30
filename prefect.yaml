@@ -8,7 +8,7 @@ push: null
 
 pull:
   - prefect.deployments.steps.set_working_directory:
-      directory: "X:/emily.ssa/Documents/consumo_oleo"
+      directory: "."
 
 deployments:
   - name: controle-mensal
