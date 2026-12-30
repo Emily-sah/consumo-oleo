@@ -7,7 +7,7 @@ Este projeto consiste em um **pipeline de ETL (Extract, Transform, Load)** desen
 
 O processo de ETL é dividido em três etapas:
 
- - Extract (Extração): obtenção dos dados de consumo por meio de uma API do <a href="https://site.sgman.com.br" target="_blank" rel="noopener noreferrer">SGMAN</a>
+ - Extract (Extração): obtenção dos dados de consumo por meio de uma API do [SGMAN](https://site.sgman.com.br)
  - Transform (Transformação): limpeza, padronização, filtragem e cálculo das quantidades consumidas em cada período.
  - Load (Carga): consolidação dos resultados, armazenamento do histórico mensal em CSV e geração de gráficos para acompanhamento do consumo.
 
