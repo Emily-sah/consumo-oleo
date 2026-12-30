@@ -32,13 +32,13 @@ Ao final do processo, os resultados são reunidos e utilizados para gerar gráfi
 
 # **Tecnologias utilizadas**
 
-    - Python: linguagem principal do projeto.
-    - Pandas: manipulação e tratamento de dados.
-    - NumPy: operações numéricas.
-    - Requests: comunicação com a API do SGMAN.
-    - Matplotlib: geração de gráficos.
-    - Prefect: orquestração e monitoramento dos pipelines.
-    - Python-dotenv: gerenciamento das variáveis de ambiente.
+   - Python: linguagem principal do projeto.
+   - Pandas: manipulação e tratamento de dados.
+   - NumPy: operações numéricas.
+   - Requests: comunicação com a API do SGMAN.
+   - Matplotlib: geração de gráficos.
+   - Prefect: orquestração e monitoramento dos pipelines.
+   - Python-dotenv: gerenciamento das variáveis de ambiente.
 
 
 # **Estrutura do projeto**
