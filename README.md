@@ -3,7 +3,7 @@
 
 # **Sobre o projeto**
 
-Este projeto consiste em um **pipeline de ETL (Extract, Transform, Load)** desenvolvido em Python para automatizar a extração, o tratamento, a consolidação e o armazenamento dos dados mensais de consumo de óleos lubrificantes e graxas utilizados em operação.
+Este projeto consiste em um **pipeline de ETL (Extract, Transform, Load)** desenvolvido em Python para automatizar a extração, tratamento, cálculo e o armazenamento dos dados mensais de consumo de óleos lubrificantes e graxas utilizados em operação.
 
 O processo de ETL é dividido em três etapas:
 
