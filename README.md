@@ -42,7 +42,7 @@ Ao final do processo, os resultados são reunidos e utilizados para gerar gráfi
 
 
 # **Estrutura do projeto**
-
+```text
 consumo_oleo/
 │
 ├── src/
@@ -71,7 +71,7 @@ consumo_oleo/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
-
+```
 # **Funcionamento do projeto**
 
 O processo é dividido em quatro etapas principais:
