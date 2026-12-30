@@ -1,7 +1,7 @@
 ## Controle Mensal de Consumo de Óleos e Graxas
 
 
-# **Sobre o projeto**
+### **Sobre o projeto**
 
 Este projeto consiste em um **pipeline de ETL (Extract, Transform, Load)** desenvolvido em Python para automatizar a extração, tratamento, cálculo e o armazenamento dos dados mensais de consumo de óleos lubrificantes e graxas utilizados em operação.
 
