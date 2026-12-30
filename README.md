@@ -79,19 +79,23 @@ consumo_oleo/
 O processo é dividido em quatro etapas principais:
 
 **1. Consulta dos dados**
+
 Cada material possui seu próprio pipeline, responsável por consultar os registros de consumo na API do SGMAN.
 
 **2. Tratamento e cálculo**
+
 Os dados recebidos passam por processos de limpeza, conversão de tipos, filtragem por locais de consumo e cálculo das quantidades utilizadas no período.
 
 Os pipelines também possuem tratamento para situações em que não existem registros de consumo no mês.
 
 **3. Consolidação e geração do gráfico**
+
 O arquivo main.py coordena a execução dos pipelines individuais, reúne os resultados e encaminha as quantidades para o arquivo grafico.py.
 
 O gráfico apresenta o consumo mensal dos diferentes materiais, permitindo uma visualização consolidada dos resultados.
 
 **4. Armazenamento do histórico**
+
 O arquivo historico.py é responsável por armazenar os resultados consolidados de cada competência.
 
 Os dados são registrados no arquivo dados/historico_consumo.csv, permitindo preservar os resultados de meses anteriores.
