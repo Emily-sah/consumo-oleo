@@ -1,0 +1,6 @@
+prefect
+requests
+pandas
+numpy
+matplotlib
+python-dotenv

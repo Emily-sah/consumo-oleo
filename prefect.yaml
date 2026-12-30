@@ -1,0 +1,25 @@
+
+name: consumo-oleos
+
+prefect-version: 3.9.2
+
+build: null
+push: null
+
+pull:
+  - prefect.deployments.steps.set_working_directory:
+      directory: "X:/emily.ssa/Documents/consumo_oleo"
+
+deployments:
+  - name: controle-mensal
+    version: "1.0"
+    entrypoint: src/main.py:controle_mensal
+    work_pool:
+      name: consumo-oleos-pool
+      work_queue_name: default
+      job_variables: {}
+    schedules:
+      - cron: "0 6 2 * *"
+        timezone: America/Sao_Paulo
+        active: true
+    parameters: {}
